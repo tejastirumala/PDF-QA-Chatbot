@@ -38,7 +38,6 @@ streamlit run app.py
 
  Workflow
 
-PDF Upload → Text Extraction → Chunking → Embeddings → In-Memory Vector Store → Semantic Search → Gemini AI → Answer with Source Pages
 
 
 
